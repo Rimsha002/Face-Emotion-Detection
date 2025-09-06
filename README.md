@@ -121,18 +121,19 @@ Face_Emotion_Detection/
 
 * **Overlay of all emotions with probabilities**
 <!-- sample images attach -->
-![neutral](/images/face_neutral.png)
-![happy](/images/face_happy.png)
-![sad](/images/face_sad.png)
-![surprise](/images/face_surprise.png)
-![angry](/images/face_angry.png)
-![disgust](/images/face_disgust.png)
-![fear](/images/face_fear.png)
+<img src="/images/face_neutral.png" alt="neutral" width="400" height="400"/>
+<img src="/images/face_happy.png" alt="happy" width="400" height="400"/>
+<img src="/images/face_sad.png" alt="sad" width="400" height="400"/>
+<img src="/images/face_surprise.png" alt="surprise" width="400" height="400"/>
+<img src="/images/face_angry.png" alt="angry" width="400" height="400"/>
+<img src="/images/face_disgust.png" alt="disgust" width="400" height="400"/>
+<img src="/images/face_fear.png" alt="fear" width="400" height="400"/>
+
 
 
 * **Live Webcam Feed** with emotion label & confidence score
 ```markdown
-![Watch the demo video](/videos/Emotion%20detection.mp4)
+![Watch the demo video]([/videos/Emotion%20detection.mp4](https://github.com/Rimsha002/Face-Emotion-Detection/blob/main/videos/Emotion%20detection.mp4))
 ```
 
 ---
