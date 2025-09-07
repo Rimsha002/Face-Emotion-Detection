@@ -29,9 +29,11 @@ Face_Emotion_Detection/
 
 ### Dataset
 
-| Dataset                                      | Classes|
-| --------------------------------------------- | ----------------------------------------------- |
-| **FER2013 (Facial Expression Recognition 2013)** | Angry, Disgust, Fear, Happy, Sad, Surprise, Neutral |
+| Split   | Images | Classes        |
+|---------|--------|----------------|
+| **FER2013 (Facial Expression Recognition 2013)** | 35,887 | Angry, Disgust, Fear, Happy, Sad, Surprise, Neutral |
+| Train   | 28,709 | All 7 classes  |
+| Test    | 7,178  | All 7 classes  |
 
 ---
 
@@ -51,15 +53,16 @@ Face_Emotion_Detection/
 
 | Metric             | Accuracy |
 | ------------------ | -------- |
-| **Top-1 Accuracy** | 65.5%    |
-| **Top-5 Accuracy** | 99.1%    |
+| **Top-1 Accuracy** | ~71%    |
+| **Top-5 Accuracy** | ~99.4%    |
+| **Loss (final)** | ~0.60    |
 
 ---
 
 ###  Interpretation
 
-* **Top-1 Accuracy (65.5%)** → The model’s **first prediction** is correct \~65.5% of the time.
-*  **Top-5 Accuracy (99.1%)** → The **true emotion** is within the top 5 predictions \~99.1% of the time.
+* **Top-1 Accuracy (71%)** → The model’s **first prediction** is correct \~65.5% of the time.
+*  **Top-5 Accuracy (99.4%)** → The **true emotion** is within the top 5 predictions \~99.4% of the time.
   *(Since FER2013 has 7 total classes, this means the model almost always includes the correct label in its top guesses.)*
 
 
