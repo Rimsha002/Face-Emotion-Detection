@@ -334,14 +334,14 @@ cv2.destroyAllWindows()
 '''
 Classification Result: 
 classes   top1_acc   top5_acc
-all       0.655      0.991
+all       0.710      0.994
 
 
-Top-1 Accuracy = 0.655 → 65.5%
+Top-1 Accuracy = 0.71 → 71%
 This means my model predicts the correct emotion as the top choice about 65.5% of the time.
 
-Top-5 Accuracy = 0.991 → 99.1%
-This means the correct emotion is in the top 5 predictions about 99.1% of the time (but since FER2013 has only 7 emotions, this almost means it's nearly always included).
+Top-5 Accuracy = 0.994 → 99.4%
+This means the correct emotion is in the top 5 predictions about 99.4% of the time (but since FER2013 has only 7 emotions, this almost means it's nearly always included).
 
-So your final model accuracy = ~65.5% out of 100 (Top-1).
+So your final model accuracy = ~71% out of 100 (Top-1).
 '''
